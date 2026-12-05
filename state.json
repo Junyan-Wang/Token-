@@ -2,7 +2,7 @@
   "first_run": false,
   "prices": {
     "deepseek/deepseek-v4-pro-0813": {
-      "prompt": 0.2245,
+      "prompt": 0.1307,
       "completion": 4.4
     },
     "deepseek/deepseek-v4-flash-0731": {
@@ -11,7 +11,7 @@
     },
     "moonshotai/kimi-k3": {
       "prompt": 0.192,
-      "completion": 16.0
+      "completion": 15.9
     },
     "z-ai/glm-5.3": {
       "prompt": 0.0697,
@@ -58,7 +58,7 @@
       "completion": 12.5
     }
   },
-  "last_run": "2026-12-04 13:54",
+  "last_run": "2026-12-05 08:01",
   "model_count": 14,
   "cny_rate": 7.2
 }
