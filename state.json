@@ -52,13 +52,9 @@
     "meta-llama/llama-4-maverick": {
       "prompt": 0.35,
       "completion": 1.0
-    },
-    "amazon/nova-premier-v1": {
-      "prompt": 2.5,
-      "completion": 12.5
     }
   },
-  "last_run": "2026-12-07 08:32",
-  "model_count": 14,
+  "last_run": "2026-12-08 02:17",
+  "model_count": 13,
   "cny_rate": 7.2
 }
