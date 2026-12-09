@@ -2,7 +2,7 @@
   "first_run": false,
   "prices": {
     "deepseek/deepseek-v4-pro-0813": {
-      "prompt": 0.1401,
+      "prompt": 0.2482,
       "completion": 4.4
     },
     "deepseek/deepseek-v4-flash-0731": {
@@ -16,10 +16,6 @@
     "z-ai/glm-5.3": {
       "prompt": 0.0697,
       "completion": 1.4
-    },
-    "tencent/hy4-preview": {
-      "prompt": 0.834,
-      "completion": 2.501
     },
     "bytedance-seed/seed-2-1-turbo": {
       "prompt": 0.5,
@@ -54,7 +50,7 @@
       "completion": 1.0
     }
   },
-  "last_run": "2026-12-08 15:39",
-  "model_count": 13,
+  "last_run": "2026-12-09 11:40",
+  "model_count": 12,
   "cny_rate": 7.2
 }
