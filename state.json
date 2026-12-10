@@ -2,8 +2,8 @@
   "first_run": false,
   "prices": {
     "deepseek/deepseek-v4-pro-0813": {
-      "prompt": 0.12940000000000002,
-      "completion": 4.4
+      "prompt": 0.55,
+      "completion": 2.0
     },
     "deepseek/deepseek-v4-flash-0731": {
       "prompt": 0.06,
@@ -50,7 +50,7 @@
       "completion": 1.0
     }
   },
-  "last_run": "2026-12-10 03:18",
+  "last_run": "2026-12-10 19:51",
   "model_count": 12,
   "cny_rate": 7.2
 }
