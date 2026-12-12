@@ -10,8 +10,8 @@
       "completion": 0.18
     },
     "moonshotai/kimi-k3": {
-      "prompt": 0.192,
-      "completion": 15.9
+      "prompt": 1.5,
+      "completion": 7.5
     },
     "z-ai/glm-5.3": {
       "prompt": 0.0697,
@@ -50,7 +50,7 @@
       "completion": 1.0
     }
   },
-  "last_run": "2026-12-11 15:22",
+  "last_run": "2026-12-12 14:54",
   "model_count": 12,
   "cny_rate": 7.2
 }
